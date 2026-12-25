@@ -1,0 +1,11 @@
+build/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.a
+*.lib
+*.exp
+__pycache__/
+src/icon.h
